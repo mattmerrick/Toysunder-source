@@ -10,13 +10,20 @@ This repo does **not** ship the private Toys Under application code. It ships th
 |------|---------|
 | [`AFFILIATE-SITE-MASTER-PROMPT.md`](./AFFILIATE-SITE-MASTER-PROMPT.md) | The full guide + copy-paste **master prompt** for Cursor, Claude Code, or similar tools |
 
+### Highlights inside the master prompt
+
+- **Niches people actually pay for** — forced spend, budget keywords, cart/AOV math (not SEO volume alone)
+- **AI prompts for Amazon commission rates** — copy-paste Prompts A/B/C so your agent pulls **current** US category fees before you pick a vertical
+- **X distribution (@mattmerrick16)** — articles, build-in-public, repo as “free sauce,” Reddit-first traffic, no paid ads; includes tweet templates and Phase 11 in the agent prompt
+
 ## How to use it
 
 1. Open [`AFFILIATE-SITE-MASTER-PROMPT.md`](./AFFILIATE-SITE-MASTER-PROMPT.md).
 2. Fill in the **Project inputs** section at the top of the agent prompt (niche, domain, budget tiers, Amazon tag, etc.).
 3. Copy the entire fenced block labeled **“AGENT PROMPT (start here)”** into your agent.
-4. Run **phase by phase** — start with **Phase 0 (niche research)** before any scaffold. The agent should produce `docs/niche-research.md` and a keyword matrix before writing app code.
+4. Run **phase by phase** — start with **Phase 0 (niche research)** before any scaffold. Use the **“people pay” checklist** and **Amazon fee AI prompts** before picking a niche. The agent should produce `docs/niche-research.md`, `docs/amazon-commission-research.md`, and a keyword matrix before writing app code.
 5. Use [Toys Under](https://www.toysunder.com/) as the UX/reference implementation while you build.
+6. Plan launch distribution with **Phase 11** — promote on [@mattmerrick16](https://x.com/mattmerrick16) (articles, repo link, 1–2 posts/day) plus Reddit; see Appendix G for tweet drafts.
 
 ## What the Toys Under playbook actually is (short version)
 

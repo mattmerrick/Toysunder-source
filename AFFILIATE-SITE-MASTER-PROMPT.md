@@ -23,6 +23,168 @@ Replicate this **shape** in a new niche by swapping: audience, budget breakpoint
 
 ---
 
+## Find a niche people actually *pay* for (not just click)
+
+Commission rate alone does not pick your niche. **Paying** means real shoppers open Amazon with a card, at ticket sizes that make 3% worthwhile. Toys Under works because gifts are **mandatory spend** (birthdays, Christmas, school parties) with a clear budget cap — parents are already hunting “under $25.”
+
+### The “people pay” checklist
+
+Before you build, every candidate niche must pass these gates:
+
+| Gate | Question | Red flag |
+|------|----------|----------|
+| **Forced spend** | Is there a deadline or social obligation to buy? (holiday, baby shower, new hobby, move-in) | “Nice to have” only — nobody *has* to buy |
+| **Budget language** | Do real humans say “under $X” or “best for $Y”? | Only vague “best [product]” with no price frame |
+| **Cart math** | Typical order $40–$150+ with **multiple items** possible? | Single $8 commodity, 1% grocery, 0% gift cards |
+| **Buyer urgency** | Can they decide in one session from your page? | Needs weeks of research or professional install |
+| **Amazon fit** | Prime, reviews, 4★+ depth, not B2B-only SKUs | Catalog is thin, counterfeit-heavy, or mostly local services |
+| **Your distribution** | Can **you** reach these buyers (X, Reddit, SEO) without paid ads? | Niche you cannot talk about credibly |
+
+**Formula (rough expected commission per 100 clicks):**
+
+`EPC ≈ (click-to-Amazon rate) × (order rate) × (average order value) × (commission %) × (1 + cart bump)`
+
+Amazon’s **cart rule** helps: one click can credit the whole cart for 90 days if they add to cart within 24h — so gift and “stock up” niches outperform single-SKU impulse.
+
+**Toys Under example:** 3% Toys & Games, but Q4 gift intent, $25–$75 AOV, parents often add 2–3 items → workable. Matt chose toys knowing **almost every adult knows a kid** — broad distribution on X/Reddit without hyper-targeting.
+
+**Output:** In `docs/niche-research.md`, add a **“People pay”** column (yes/no + why) and estimated AOV, not just SEO volume.
+
+---
+
+## Ask your AI for Amazon’s best commission fees (copy-paste)
+
+Rates change. Never trust a blog from 2023. **Step 1:** have your AI pull **current** US Amazon Associates standard rates from Amazon’s official schedule (or authoritative refresh dated this year). **Step 2:** map your short-listed niches to **categories**. **Step 3:** rank by **expected dollars**, not headline %.
+
+### Prompt A — full commission table (run first)
+
+Copy into ChatGPT, Claude, or Cursor with web search:
+
+```text
+You are researching Amazon Associates (US) for a curated affiliate site.
+
+1. Find Amazon’s current “Associates Program Standard Commission Income Statement” (or equivalent official Amazon page). Cite the URL and the date you verified it.
+2. Output a markdown table: every product category group and its commission percentage.
+3. Flag categories at 0% (gift cards, etc.) and the highest tiers (e.g. Luxury Beauty 10%, many default “all other” 4%).
+4. Note the cookie window: 24-hour click, 90-day cart rule for items added to cart within 24h.
+5. Do NOT invent rates. If you cannot verify, say so and list what to check manually.
+
+Then recommend 5 niche ideas that combine: (a) 4% or higher category OR high AOV at 3%, (b) strong “under $X” gift/shopping intent, (c) curatable catalog on Amazon.
+```
+
+### Prompt B — score *your* niche shortlist
+
+```text
+Here are my niche candidates: [list 3–5]
+
+For each:
+- Amazon category / commission rate (from current US schedule)
+- Typical AOV on Amazon for this niche
+- Whether buyers stack multiple items in cart (yes/no)
+- Estimated commission % × AOV for one converting visitor
+- “People pay” score 1–10 (gift obligation, urgency, budget searches)
+- Risk (returns, liability, seasonality)
+
+Pick one winner for a Toys-Under-style curated site. Be honest if Toys-level traffic still won’t pay rent at 3%.
+```
+
+### Prompt C — validate one niche before you code
+
+```text
+Niche: [one line]
+Shopper: [who pays]
+Domain idea: [XUnder.com]
+
+Search the web for: “[niche] gifts under $25”, Amazon bestsellers in this category, and 2 affiliate competitors.
+
+Return:
+- 10 real Amazon ASINs that would belong in a curated launch catalog (title + why)
+- 15 programmatic page slugs (budget × persona)
+- Whether Amazon rate is 3%, 4%, or higher for these ASINs’ categories
+- Go / no-go with one paragraph
+```
+
+Save AI output to `docs/amazon-commission-research.md` with **verification date**. Re-run quarterly.
+
+---
+
+## Promote from X (@mattmerrick16) — Matt’s playbook
+
+This is how [Toys Under](https://www.toysunder.com/) was marketed in public on X **without paid ads** — mirror it for each new affiliate site and use this repo as the “free sauce” thread.
+
+**Account:** [@mattmerrick16](https://x.com/mattmerrick16) (~6k followers) — builder/parent audience, indie hacker replies, build-in-public energy.
+
+### What actually gets distribution
+
+| Asset | Role | Example pattern |
+|-------|------|-----------------|
+| **X Article** | Trust + bookmarks + off-platform SEO | “I made $800 in two days with a site that helps parents find toys on a budget” — link to article, then site |
+| **Build-in-public tweets** | Daily motivation + link in reply or body | Revenue goal framing (“$1k/mo extra for my family”), link `toysunder.com` |
+| **Marketing breakdown tweet** | Saves + DMs from copycats | List channels: Reddit, Medium, Threads/TikTok/FB/Insta — be honest what’s working |
+| **Replies on large accounts** | Borrow reach | When [@marclou](https://x.com/marclou), indie hacker, or “how to grow” posts go viral — **add value first**, mention affiliate sites only if relevant (“How can we add Amazon affiliate sites!”) |
+| **This GitHub repo** | Authority + followers who build their own | Post: “Free prompt for how I built Toys Under” → `Toysunder-source` + `AFFILIATE-SITE-MASTER-PROMPT.md` |
+| **Universal hook** | Why X-wide posts still convert | Toys: “everyone knows a kid” — pick niches with a **similarly wide** emotional hook for standalone tweets |
+
+Matt’s stated stack (Dec 2025): **Reddit and X highest**, then YouTube, Medium, FB — **no ad budget**.
+
+### X content calendar (no spam)
+
+- **1–2 original posts/day max** on the site; rest is **replies** (same discipline as Reddit karma accounts).
+- **1 X Article / month** when you have a real milestone ($X revenue, niche research, launch).
+- **Pin** or bio: one line + link (Matt’s bio: “helping you find toys for your kids without the fluff and fake reviews” → site).
+- **Seasonal spikes:** Q4 Christmas toy threads; for a new niche, map your Black Friday / gift season hooks.
+- **Cross-post:** Article → Medium → link both on X. Reddit gets **value posts**, not bare links (gift guides, “how I built this”).
+
+### Tweet templates (swap domain/niche)
+
+**Launch / sauce**
+
+```text
+I open-sourced the prompt I used to build [SiteName] (Toys Under-style curated Amazon affiliate site).
+
+Niche research → Amazon commission check → Next.js catalog → programmatic “under $X” pages.
+
+Free: [GitHub repo link]
+
+Site: [your domain]
+```
+
+**Milestone**
+
+```text
+[SiteName] is [N] days old.
+
+What’s working: [1 channel — e.g. Reddit gift threads / X article / SEO page].
+
+What I’d copy: budget-first UX, hand-curated catalog, no fake reviews.
+
+[link to best-converting guide]
+```
+
+**Reply in indie hacker threads**
+
+```text
+Amazon affiliate sites fit the “single-player MRR” stack if you pick a niche people already pay for (gifts, hobbies with AOV).
+
+I documented the full build + AI niche/commission prompts here: [repo link]
+```
+
+### Tie X to every post in your history
+
+You do not need to delete old tweets. **Retrofit:**
+
+1. **Bio + pinned** → current flagship site or repo.
+2. **Quote-tweet** your best-performing article when you ship a new niche site.
+3. **Reply to your own marketing thread** with updates (“Reddit vs X traffic week 2”).
+4. When someone asks “how did you get traffic?” — **link the specific guide** on your site (`/guides/birthday-gifts-for-kids`), not just homepage.
+5. Share **Toysunder-source** whenever you talk Amazon affiliates on X — it is the long-form answer that fits in a bookmark.
+
+### UTM / tracking (optional)
+
+Use `?utm_source=twitter&utm_medium=social&utm_campaign=mattmerrick16` on links in articles; compare in analytics vs Reddit `utm_source=reddit`.
+
+---
+
 ## AGENT PROMPT (start here)
 
 ```markdown
@@ -95,6 +257,18 @@ Analyze 5 sites in the niche (and Toys Under as the UX reference). Document:
 ### 0.4 Amazon commission sanity check
 
 Look up current Amazon Associates **category commission rates** for your niche (US). Note cookie window (24h + 90-day cart rule). Factor this into expected revenue — do not overpromise.
+
+**Use the copy-paste AI prompts** in the human section above (“Ask your AI for Amazon’s best commission fees”). Save results to `docs/amazon-commission-research.md` with verification date and official Amazon URL.
+
+### 0.5 Niche must be a “people pay” niche
+
+Do not start coding until the winner passes the **“people pay” checklist** (forced spend, budget language, cart math, Amazon fit, distribution you can reach on X/Reddit without ads). Document in `docs/niche-research.md`:
+
+- Why shoppers **open their wallet** (occasion, obligation, pain)
+- Estimated **AOV** and **commission dollars per order** (rate × AOV), not just %
+- Why the niche is shareable on **X** (@mattmerrick16 style): universal hook or clear builder story
+
+Reject niches that only win on keyword volume but fail cart math (e.g. 1% grocery, 0% categories).
 
 ---
 
@@ -442,6 +616,52 @@ When I run this prompt, complete in order:
 
 ---
 
+## PHASE 11 — Distribution: X (@mattmerrick16) + cross-channel
+
+Assume **$0 ad spend**. Plan launch marketing in `docs/distribution.md`.
+
+### 11.1 X (primary personal brand)
+
+Account: **@mattmerrick16** — builder + parent audience; ~6k followers; indie hacker reply graph.
+
+**Must ship:**
+
+1. **Bio** — one-line value prop + link to flagship site (or GitHub repo when selling the playbook).
+2. **One X Article** within 14 days of launch: revenue or build story, honest numbers, link to site + this repo’s master prompt.
+3. **Marketing stack tweet** — channels ranked (Matt: Reddit & X top; Medium; short-form video/FB optional).
+4. **1–2 posts/day cap**; prioritize **high-signal replies** on viral builder/growth posts over link-dumping.
+5. **Universal angle** — explain why *strangers* on X still care (Toys: everyone knows a kid; your niche needs an equivalent hook).
+6. **Repo as magnet** — when discussing Amazon affiliates, link `Toysunder-source` / `AFFILIATE-SITE-MASTER-PROMPT.md`.
+
+**Tweet types to schedule:**
+
+- Open-source / “free sauce” (repo link)
+- Week-N traffic/revenue update (real or “too early”)
+- Single **guide deep-link** (best SEO page), not always homepage
+- Quote-tweet or RT your article when milestones hit
+
+Optional UTMs: `utm_source=twitter&utm_medium=social&utm_campaign=mattmerrick16`
+
+### 11.2 Reddit (highest converting for Toys Under early)
+
+- Aged accounts, **1–2 helpful posts/day**, not spam.
+- Monitor ask-style subs for intent (“gift ideas for…”, “toys under $25”).
+- Full guide post with value; link only where sub rules allow.
+
+### 11.3 Medium + elsewhere
+
+- Cross-post X Article to Medium with canonical link.
+- Repurpose one guide into a Medium piece; CTA to budget aisle on site.
+
+### 11.4 What not to do (Matt’s stated approach)
+
+- No paid FB/Twitter ads until organic channel mix is understood.
+- Do not automate posting before you know which messages convert (`docs/distribution.md` tracks experiments).
+
+**Output:** `docs/distribution.md` with 30-day calendar, tweet drafts (5), one article outline, 10 subreddit/reply targets.
+
+---
+
 ## Appendix A — Toys Under public sitemap patterns (clone the topology)
 
 Use these as **templates** when choosing slugs in a new niche:
@@ -519,6 +739,90 @@ Mine from: People Also Ask, parent forums, Amazon Q&A themes. Always answer in *
 - Do not imply you are Amazon.
 - Price/display rules: safest MVP is **not** showing numeric price on-site; link out for current price.
 - Keep Associates **operating agreement** link in internal docs; re-check quarterly.
+
+---
+
+## Appendix F — Amazon commission quick reference (verify with AI first)
+
+US rates **change** — use Prompt A in the human section before trusting this table. Typical structure (late 2025 / check Amazon):
+
+| Rate | Example categories |
+|------|---------------------|
+| 10% | Luxury Beauty, some premium programs |
+| 4% | Many “all other” categories, apparel-adjacent |
+| 4.5% | Physical books, kitchen, automotive |
+| 3% | **Toys**, home, pets, sports, baby, tools, outdoors |
+| 2% | Some electronics subsets |
+| 1% | Grocery, health/personal care |
+| 0% | Gift cards, some restricted categories |
+
+**Strategy:** Higher % is nice; **gift niches at 3%** with $50+ AOV and Q4 seasonality often beat 4% low-ticket junk. Let AI score **dollars per conversion**, not ego %.
+
+---
+
+## Appendix G — @mattmerrick16 X post kit
+
+Ready-to-edit posts. Replace `[Site]`, `[URL]`, `[Repo]`.
+
+**1. Free sauce (repo)**
+
+```text
+Free sauce: how I built Toys Under-style Amazon affiliate sites.
+
+- Find a niche people actually pay for
+- Ask AI to verify Amazon commission rates (not stale blogs)
+- Curated catalog + “under $X” pages + guides
+
+Prompt + playbook: [Repo]
+Live example: https://www.toysunder.com/
+```
+
+**2. Article promo**
+
+```text
+I made [$X] in [timeframe] with a curated Amazon affiliate site for [audience].
+
+No ads. Reddit + X + one honest article.
+
+How I built it (and how you can): [Article URL]
+Shop: [URL]
+```
+
+**3. Channel honesty**
+
+```text
+How I’m marketing [URL] with $0 ad budget:
+
+- Reddit — intent threads (gift / budget questions)
+- X — build in public + articles + replies
+- Medium — cross-post the build story
+- Short video / FB — optional
+
+What’s actually sending clicks this week: [fill in from analytics]
+```
+
+**4. Niche + commission (educational)**
+
+```text
+Picking an Amazon affiliate niche:
+
+Don’t chase 10% if nobody buys.
+Do chase: forced spend (gifts), “under $X” searches, $40+ carts, 3–4% you can live with.
+
+I use AI to pull Amazon’s current category fee table, then score AOV × rate.
+
+Full rubric in [Repo] AFFILIATE-SITE-MASTER-PROMPT.md
+```
+
+**5. Reply to “how do I monetize?” / TrustMRR / indie hacker posts**
+
+```text
+Curated Amazon catalog sites are underrated: one tight UX, SEO long-tail, Associates link.
+
+Hardest part is niche + curation, not Next.js.
+
+I open-sourced my prompt: [Repo]
+```
 
 ---
 
