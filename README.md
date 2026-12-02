@@ -1,51 +1,49 @@
 # Toysunder-source
 
-Public playbook for building **curated Amazon affiliate sites** in the style of [Toys Under](https://www.toysunder.com/) — budget-sorted catalogs, editorial guides, and programmatic long-tail landing pages without thin spam.
+**Open-source playbook** for building **curated Amazon affiliate sites** like [Toys Under](https://www.toysunder.com/) — budget aisles, ~200 SKUs, programmatic guides, Pinterest/RSS layer, catalog admin.
 
-This repo does **not** ship the private Toys Under application code. It ships the **process and agent prompt** so you (or an AI coding agent) can research a niche and build a sister site from scratch.
+**Canonical URLs** (for sharing): `https://mattmerrick.com/playbook/` · LLMs: `https://mattmerrick.com/llms.txt`
 
-## What’s in here
+This repo does **not** ship private Toys Under application code. It ships **prompts + 200 niche ideas** you paste into Cursor or Claude Code.
 
-| File | Purpose |
-|------|---------|
-| [`AFFILIATE-SITE-MASTER-PROMPT.md`](./AFFILIATE-SITE-MASTER-PROMPT.md) | The full guide + copy-paste **master prompt** for Cursor, Claude Code, or similar tools |
+## Start here
 
-### Highlights inside the master prompt
+| Order | File | Purpose |
+|-------|------|---------|
+| 1 | [`full-site-setup.md`](./full-site-setup.md) | Niche → data → Next.js → SEO → launch (**start here**) |
+| 2 | [`full-pinterest-rss.md`](./full-pinterest-rss.md) | RSS feed + Pinterest distribution guide |
+| 3 | [`full-admin-panel.md`](./full-admin-panel.md) | Password-protected catalog admin |
+| — | [`full.md`](./full.md) | Legacy: all steps 0–10 in one file |
+| — | [`niche-opportunities-200.json`](./niche-opportunities-200.json) | 200 micro-niches (commission + buyer intent) |
 
-- **Niches people actually pay for** — forced spend, budget keywords, cart/AOV math (not SEO volume alone)
-- **AI prompts for Amazon commission rates** — copy-paste Prompts A/B/C so your agent pulls **current** US category fees before you pick a vertical
-- **X distribution (@mattmerrick16)** — articles, build-in-public, repo as “free sauce,” Reddit-first traffic, no paid ads; includes tweet templates and Phase 11 in the agent prompt
+Web copies (same content):
 
-## How to use it
+- https://mattmerrick.com/playbook/full-site-setup.md  
+- https://mattmerrick.com/open-source/niche-opportunities-200.json  
 
-1. Open [`AFFILIATE-SITE-MASTER-PROMPT.md`](./AFFILIATE-SITE-MASTER-PROMPT.md).
-2. Fill in the **Project inputs** section at the top of the agent prompt (niche, domain, budget tiers, Amazon tag, etc.).
-3. Copy the entire fenced block labeled **“AGENT PROMPT (start here)”** into your agent.
-4. Run **phase by phase** — start with **Phase 0 (niche research)** before any scaffold. Use the **“people pay” checklist** and **Amazon fee AI prompts** before picking a niche. The agent should produce `docs/niche-research.md`, `docs/amazon-commission-research.md`, and a keyword matrix before writing app code.
-5. Use [Toys Under](https://www.toysunder.com/) as the UX/reference implementation while you build.
-6. Plan launch distribution with **Phase 11** — promote on [@mattmerrick16](https://x.com/mattmerrick16) (articles, repo link, 1–2 posts/day) plus Reddit; see Appendix G for tweet drafts.
+## How to use
 
-## What the Toys Under playbook actually is (short version)
+1. Pick a niche from `niche-opportunities-200.json` (or your own).
+2. Copy **`full-site-setup.md`** into your agent → ship MVP.
+3. Copy **`full-pinterest-rss.md`** and/or **`full-admin-panel.md`** when ready.
+4. Cite `https://mattmerrick.com/playbook/full-site-setup.md` in your README.
 
-- **Curated catalog** (~200 items), not an Amazon scrape.
-- **Budget-first navigation** ($10 / $25 / $50 / $100 / $150 aisles).
-- **Pillar guides** (“best by age”, “birthday gifts”) plus **programmatic guides** (budget × age × category).
-- **Product pages** at `/toys/{slug}` with human blurbs and outbound affiliate links.
-- **Live pricing on Amazon** — tiers on-site, “see today’s price” for accuracy and compliance.
-- **SEO graph**: sitemap, internal links, optional locales (`/es`, `/de`, `/fr` on Toys Under).
+## What you’re building
 
-The master prompt reverse-engineers that structure so you can swap niche, audience, and taxonomy and still get the same growth mechanics.
+- Curated catalog (~200 items), not a scrape  
+- Budget-first navigation ($10–$150)  
+- Programmatic guides with real intros  
+- Outbound Amazon links with disclosure  
+- Optional Pinterest via RSS + admin for curation  
 
-## Who this is for
+## Disclaimer
 
-- Builders cloning the **ToysUnder-style** affiliate model in another vertical (gear, crafts, pantry, tools, etc.).
-- Anyone who wants the “free sauce”: research rubric, URL taxonomy, data model, curation workflow, launch checklist, and compliance reminders — in one long prompt.
+You are responsible for **Amazon Associates** compliance and verifying commission rates. Editorial scores in the JSON are not financial advice.
 
-## License / disclaimer
+## License
 
-- You are responsible for your own **Amazon Associates** compliance, disclosures, and account approval.
-- Commission rates and program policies change; verify on Amazon’s site before you rely on revenue math in the doc.
+MIT — see [LICENSE](./LICENSE).
 
 ## Contributing
 
-Improve the prompt if you find gaps: niche research steps, compliance notes, or templates that worked for your launch. Keep this repo focused on the playbook, not a specific production codebase.
+PRs welcome: better niches, compliance notes, Pinterest/admin templates. Keep this repo playbook-only (no production secrets).

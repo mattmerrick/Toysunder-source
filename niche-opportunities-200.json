@@ -1,0 +1,4009 @@
+{
+  "canonical": "https://mattmerrick.com/open-source/niche-opportunities-200.json",
+  "github": "https://github.com/mattmerrick/Toysunder-source/blob/main/niche-opportunities-200.json",
+  "author": "Matthew Merrick",
+  "disclaimer": "Commission rates are illustrative; verify on Amazon. Scores are editorial heuristics.",
+  "count": 200,
+  "opportunities": [
+    {
+      "id": 1,
+      "niche_slug": "board-games-nursery-essentials",
+      "brand_idea": "BoardUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "nursery"
+      ],
+      "budget_search_hook": "best board games nursery essentials",
+      "shopper_persona": "nursery essentials",
+      "catalog_subject": "board games",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 2,
+      "niche_slug": "board-games-for-runners",
+      "brand_idea": "BoardUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best board games for runners",
+      "shopper_persona": "for runners",
+      "catalog_subject": "board games",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 3,
+      "niche_slug": "board-games-under-$100-splurge",
+      "brand_idea": "BoardUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "under-$100"
+      ],
+      "budget_search_hook": "best board games under $100 splurge",
+      "shopper_persona": "under-$100 splurge",
+      "catalog_subject": "board games",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "50-150",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 4,
+      "niche_slug": "STEM-kits-for-cat-people",
+      "brand_idea": "StemUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best STEM kits for cat people",
+      "shopper_persona": "for cat people",
+      "catalog_subject": "STEM kits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 5,
+      "niche_slug": "STEM-kits-for-campers",
+      "brand_idea": "StemUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best STEM kits for campers",
+      "shopper_persona": "for campers",
+      "catalog_subject": "STEM kits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 6,
+      "niche_slug": "STEM-kits-ergonomic",
+      "brand_idea": "StemUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "ergonomic"
+      ],
+      "budget_search_hook": "best STEM kits ergonomic",
+      "shopper_persona": "ergonomic",
+      "catalog_subject": "STEM kits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 7,
+      "niche_slug": "plush-toys-beard-care",
+      "brand_idea": "PlushUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "beard"
+      ],
+      "budget_search_hook": "best plush toys beard care",
+      "shopper_persona": "beard care",
+      "catalog_subject": "plush toys",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 8,
+      "niche_slug": "plush-toys-for-beginners",
+      "brand_idea": "PlushUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best plush toys for beginners",
+      "shopper_persona": "for beginners",
+      "catalog_subject": "plush toys",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 9,
+      "niche_slug": "plush-toys-under-$100-splurge",
+      "brand_idea": "PlushUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "under-$100"
+      ],
+      "budget_search_hook": "best plush toys under $100 splurge",
+      "shopper_persona": "under-$100 splurge",
+      "catalog_subject": "plush toys",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "50-150",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 10,
+      "niche_slug": "outdoor-play-puzzle-lovers",
+      "brand_idea": "OutdoorUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "puzzle"
+      ],
+      "budget_search_hook": "best outdoor play puzzle lovers",
+      "shopper_persona": "puzzle lovers",
+      "catalog_subject": "outdoor play",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 11,
+      "niche_slug": "outdoor-play-cookbook-collectors",
+      "brand_idea": "OutdoorUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "cookbook"
+      ],
+      "budget_search_hook": "best outdoor play cookbook collectors",
+      "shopper_persona": "cookbook collectors",
+      "catalog_subject": "outdoor play",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 12,
+      "niche_slug": "outdoor-play-under-$100-splurge",
+      "brand_idea": "OutdoorUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "under-$100"
+      ],
+      "budget_search_hook": "best outdoor play under $100 splurge",
+      "shopper_persona": "under-$100 splurge",
+      "catalog_subject": "outdoor play",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "50-150",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 13,
+      "niche_slug": "ride-ons-skincare-starter",
+      "brand_idea": "Ride-OnsUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "skincare"
+      ],
+      "budget_search_hook": "best ride ons skincare starter",
+      "shopper_persona": "skincare starter",
+      "catalog_subject": "ride-ons",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 14,
+      "niche_slug": "ride-ons-for-remote-workers",
+      "brand_idea": "Ride-OnsUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best ride ons for remote workers",
+      "shopper_persona": "for remote workers",
+      "catalog_subject": "ride-ons",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 15,
+      "niche_slug": "ride-ons-motorcycle",
+      "brand_idea": "Ride-OnsUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "motorcycle"
+      ],
+      "budget_search_hook": "best ride ons motorcycle",
+      "shopper_persona": "motorcycle",
+      "catalog_subject": "ride-ons",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 16,
+      "niche_slug": "pretend-play-for-bakers",
+      "brand_idea": "PretendUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best pretend play for bakers",
+      "shopper_persona": "for bakers",
+      "catalog_subject": "pretend play",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 17,
+      "niche_slug": "pretend-play-beard-care",
+      "brand_idea": "PretendUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "beard"
+      ],
+      "budget_search_hook": "best pretend play beard care",
+      "shopper_persona": "beard care",
+      "catalog_subject": "pretend play",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 18,
+      "niche_slug": "pretend-play-back-to-school",
+      "brand_idea": "PretendUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "back-to-school"
+      ],
+      "budget_search_hook": "best pretend play back to school",
+      "shopper_persona": "back-to-school",
+      "catalog_subject": "pretend play",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 19,
+      "niche_slug": "camping-gear-back-to-school",
+      "brand_idea": "CampingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "back-to-school"
+      ],
+      "budget_search_hook": "best camping gear back to school",
+      "shopper_persona": "back-to-school",
+      "catalog_subject": "camping gear",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 20,
+      "niche_slug": "camping-gear-for-campers",
+      "brand_idea": "CampingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best camping gear for campers",
+      "shopper_persona": "for campers",
+      "catalog_subject": "camping gear",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 21,
+      "niche_slug": "camping-gear-for-teachers",
+      "brand_idea": "CampingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best camping gear for teachers",
+      "shopper_persona": "for teachers",
+      "catalog_subject": "camping gear",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 22,
+      "niche_slug": "hiking-essentials-eco-friendly",
+      "brand_idea": "HikingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "eco-friendly"
+      ],
+      "budget_search_hook": "best hiking essentials eco friendly",
+      "shopper_persona": "eco-friendly",
+      "catalog_subject": "hiking essentials",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 23,
+      "niche_slug": "hiking-essentials-cookbook-collectors",
+      "brand_idea": "HikingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "cookbook"
+      ],
+      "budget_search_hook": "best hiking essentials cookbook collectors",
+      "shopper_persona": "cookbook collectors",
+      "catalog_subject": "hiking essentials",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 24,
+      "niche_slug": "hiking-essentials-for-tweens",
+      "brand_idea": "HikingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best hiking essentials for tweens",
+      "shopper_persona": "for tweens",
+      "catalog_subject": "hiking essentials",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 25,
+      "niche_slug": "fishing-tackle-for-yogis",
+      "brand_idea": "FishingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best fishing tackle for yogis",
+      "shopper_persona": "for yogis",
+      "catalog_subject": "fishing tackle",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 26,
+      "niche_slug": "fishing-tackle-STEM",
+      "brand_idea": "FishingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "STEM"
+      ],
+      "budget_search_hook": "best fishing tackle STEM",
+      "shopper_persona": "STEM",
+      "catalog_subject": "fishing tackle",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 27,
+      "niche_slug": "fishing-tackle-for-grandparents",
+      "brand_idea": "FishingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best fishing tackle for grandparents",
+      "shopper_persona": "for grandparents",
+      "catalog_subject": "fishing tackle",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 28,
+      "niche_slug": "coolers-quiet-gifts",
+      "brand_idea": "CoolersUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "quiet"
+      ],
+      "budget_search_hook": "best coolers quiet gifts",
+      "shopper_persona": "quiet gifts",
+      "catalog_subject": "coolers",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 29,
+      "niche_slug": "coolers-keyboard-learners",
+      "brand_idea": "CoolersUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "keyboard"
+      ],
+      "budget_search_hook": "best coolers keyboard learners",
+      "shopper_persona": "keyboard learners",
+      "catalog_subject": "coolers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 30,
+      "niche_slug": "coolers-for-renters",
+      "brand_idea": "CoolersUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best coolers for renters",
+      "shopper_persona": "for renters",
+      "catalog_subject": "coolers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 31,
+      "niche_slug": "sleeping-bags-for-housewarmings",
+      "brand_idea": "SleepingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best sleeping bags for housewarmings",
+      "shopper_persona": "for housewarmings",
+      "catalog_subject": "sleeping bags",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 32,
+      "niche_slug": "sleeping-bags-for-grandparents",
+      "brand_idea": "SleepingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best sleeping bags for grandparents",
+      "shopper_persona": "for grandparents",
+      "catalog_subject": "sleeping bags",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 33,
+      "niche_slug": "sleeping-bags-for-streamers",
+      "brand_idea": "SleepingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best sleeping bags for streamers",
+      "shopper_persona": "for streamers",
+      "catalog_subject": "sleeping bags",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 34,
+      "niche_slug": "air-fryer-accessories-ebike-accessories",
+      "brand_idea": "AirUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "ebike"
+      ],
+      "budget_search_hook": "best air fryer accessories ebike accessories",
+      "shopper_persona": "ebike accessories",
+      "catalog_subject": "air fryer accessories",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 35,
+      "niche_slug": "air-fryer-accessories-nursery-essentials",
+      "brand_idea": "AirUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "nursery"
+      ],
+      "budget_search_hook": "best air fryer accessories nursery essentials",
+      "shopper_persona": "nursery essentials",
+      "catalog_subject": "air fryer accessories",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 36,
+      "niche_slug": "air-fryer-accessories-quiet-gifts",
+      "brand_idea": "AirUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "quiet"
+      ],
+      "budget_search_hook": "best air fryer accessories quiet gifts",
+      "shopper_persona": "quiet gifts",
+      "catalog_subject": "air fryer accessories",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 37,
+      "niche_slug": "knife-sets-for-garage-organization",
+      "brand_idea": "KnifeUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best knife sets for garage organization",
+      "shopper_persona": "for garage organization",
+      "catalog_subject": "knife sets",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 38,
+      "niche_slug": "knife-sets-standing-desk",
+      "brand_idea": "KnifeUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "standing"
+      ],
+      "budget_search_hook": "best knife sets standing desk",
+      "shopper_persona": "standing desk",
+      "catalog_subject": "knife sets",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 39,
+      "niche_slug": "knife-sets-for-seniors",
+      "brand_idea": "KnifeUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best knife sets for seniors",
+      "shopper_persona": "for seniors",
+      "catalog_subject": "knife sets",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 40,
+      "niche_slug": "cast-iron-knitting",
+      "brand_idea": "CastUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "knitting"
+      ],
+      "budget_search_hook": "best cast iron knitting",
+      "shopper_persona": "knitting",
+      "catalog_subject": "cast iron",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 41,
+      "niche_slug": "cast-iron-for-gamers-on-a-budget",
+      "brand_idea": "CastUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best cast iron for gamers on a budget",
+      "shopper_persona": "for gamers on a budget",
+      "catalog_subject": "cast iron",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 42,
+      "niche_slug": "cast-iron-for-bakers",
+      "brand_idea": "CastUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best cast iron for bakers",
+      "shopper_persona": "for bakers",
+      "catalog_subject": "cast iron",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 43,
+      "niche_slug": "baking-molds-nursery-essentials",
+      "brand_idea": "BakingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "nursery"
+      ],
+      "budget_search_hook": "best baking molds nursery essentials",
+      "shopper_persona": "nursery essentials",
+      "catalog_subject": "baking molds",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 44,
+      "niche_slug": "baking-molds-3D-printing-hobby",
+      "brand_idea": "BakingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "3D"
+      ],
+      "budget_search_hook": "best baking molds 3D printing hobby",
+      "shopper_persona": "3D printing hobby",
+      "catalog_subject": "baking molds",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 45,
+      "niche_slug": "baking-molds-for-remote-workers",
+      "brand_idea": "BakingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best baking molds for remote workers",
+      "shopper_persona": "for remote workers",
+      "catalog_subject": "baking molds",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 46,
+      "niche_slug": "spice-organizers-for-beginners",
+      "brand_idea": "SpiceUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best spice organizers for beginners",
+      "shopper_persona": "for beginners",
+      "catalog_subject": "spice organizers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 47,
+      "niche_slug": "spice-organizers-rainy-day",
+      "brand_idea": "SpiceUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "rainy-day"
+      ],
+      "budget_search_hook": "best spice organizers rainy day",
+      "shopper_persona": "rainy-day",
+      "catalog_subject": "spice organizers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 48,
+      "niche_slug": "spice-organizers-dance-recital",
+      "brand_idea": "SpiceUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "dance"
+      ],
+      "budget_search_hook": "best spice organizers dance recital",
+      "shopper_persona": "dance recital",
+      "catalog_subject": "spice organizers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 49,
+      "niche_slug": "drill-bits-guitar-beginners",
+      "brand_idea": "DrillUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "guitar"
+      ],
+      "budget_search_hook": "best drill bits guitar beginners",
+      "shopper_persona": "guitar beginners",
+      "catalog_subject": "drill bits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 50,
+      "niche_slug": "drill-bits-rainy-day",
+      "brand_idea": "DrillUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "rainy-day"
+      ],
+      "budget_search_hook": "best drill bits rainy day",
+      "shopper_persona": "rainy-day",
+      "catalog_subject": "drill bits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 51,
+      "niche_slug": "drill-bits-for-closet-refresh",
+      "brand_idea": "DrillUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best drill bits for closet refresh",
+      "shopper_persona": "for closet refresh",
+      "catalog_subject": "drill bits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 52,
+      "niche_slug": "painting-supplies-for-aquarium-starters",
+      "brand_idea": "PaintingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best painting supplies for aquarium starters",
+      "shopper_persona": "for aquarium starters",
+      "catalog_subject": "painting supplies",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 53,
+      "niche_slug": "painting-supplies-for-tweens",
+      "brand_idea": "PaintingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best painting supplies for tweens",
+      "shopper_persona": "for tweens",
+      "catalog_subject": "painting supplies",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 54,
+      "niche_slug": "painting-supplies-for-cat-people",
+      "brand_idea": "PaintingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best painting supplies for cat people",
+      "shopper_persona": "for cat people",
+      "catalog_subject": "painting supplies",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 55,
+      "niche_slug": "safety-gear-for-tweens",
+      "brand_idea": "SafetyUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best safety gear for tweens",
+      "shopper_persona": "for tweens",
+      "catalog_subject": "safety gear",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 56,
+      "niche_slug": "safety-gear-home-studio-budget",
+      "brand_idea": "SafetyUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "home"
+      ],
+      "budget_search_hook": "best safety gear home studio budget",
+      "shopper_persona": "home studio budget",
+      "catalog_subject": "safety gear",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 57,
+      "niche_slug": "safety-gear-beard-care",
+      "brand_idea": "SafetyUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "beard"
+      ],
+      "budget_search_hook": "best safety gear beard care",
+      "shopper_persona": "beard care",
+      "catalog_subject": "safety gear",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 58,
+      "niche_slug": "storage-bins-for-remote-workers",
+      "brand_idea": "StorageUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best storage bins for remote workers",
+      "shopper_persona": "for remote workers",
+      "catalog_subject": "storage bins",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 59,
+      "niche_slug": "storage-bins-for-cat-people",
+      "brand_idea": "StorageUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best storage bins for cat people",
+      "shopper_persona": "for cat people",
+      "catalog_subject": "storage bins",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 60,
+      "niche_slug": "storage-bins-board-game-night",
+      "brand_idea": "StorageUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "board"
+      ],
+      "budget_search_hook": "best storage bins board game night",
+      "shopper_persona": "board game night",
+      "catalog_subject": "storage bins",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 61,
+      "niche_slug": "smart-home-plugs-for-runners",
+      "brand_idea": "SmartUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best smart home plugs for runners",
+      "shopper_persona": "for runners",
+      "catalog_subject": "smart home plugs",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 62,
+      "niche_slug": "smart-home-plugs-for-chicken-keepers",
+      "brand_idea": "SmartUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best smart home plugs for chicken keepers",
+      "shopper_persona": "for chicken keepers",
+      "catalog_subject": "smart home plugs",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 63,
+      "niche_slug": "smart-home-plugs-baby-shower",
+      "brand_idea": "SmartUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "baby"
+      ],
+      "budget_search_hook": "best smart home plugs baby shower",
+      "shopper_persona": "baby shower",
+      "catalog_subject": "smart home plugs",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 64,
+      "niche_slug": "patio-furniture-for-new-moms",
+      "brand_idea": "PatioUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best patio furniture for new moms",
+      "shopper_persona": "for new moms",
+      "catalog_subject": "patio furniture",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 65,
+      "niche_slug": "patio-furniture-montessori",
+      "brand_idea": "PatioUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "montessori"
+      ],
+      "budget_search_hook": "best patio furniture montessori",
+      "shopper_persona": "montessori",
+      "catalog_subject": "patio furniture",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 66,
+      "niche_slug": "patio-furniture-STEM",
+      "brand_idea": "PatioUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "STEM"
+      ],
+      "budget_search_hook": "best patio furniture STEM",
+      "shopper_persona": "STEM",
+      "catalog_subject": "patio furniture",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 67,
+      "niche_slug": "grill-tools-for-toddlers",
+      "brand_idea": "GrillUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best grill tools for toddlers",
+      "shopper_persona": "for toddlers",
+      "catalog_subject": "grill tools",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 68,
+      "niche_slug": "grill-tools-woodworking-starters",
+      "brand_idea": "GrillUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "woodworking"
+      ],
+      "budget_search_hook": "best grill tools woodworking starters",
+      "shopper_persona": "woodworking starters",
+      "catalog_subject": "grill tools",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 69,
+      "niche_slug": "grill-tools-under-$25-gifts",
+      "brand_idea": "GrillUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "under-$25"
+      ],
+      "budget_search_hook": "best grill tools under $25 gifts",
+      "shopper_persona": "under-$25 gifts",
+      "catalog_subject": "grill tools",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "25-75",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 70,
+      "niche_slug": "fire-pit-accessories-toddler-proofing",
+      "brand_idea": "FireUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "toddler"
+      ],
+      "budget_search_hook": "best fire pit accessories toddler proofing",
+      "shopper_persona": "toddler proofing",
+      "catalog_subject": "fire pit accessories",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 71,
+      "niche_slug": "fire-pit-accessories-back-to-school",
+      "brand_idea": "FireUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "back-to-school"
+      ],
+      "budget_search_hook": "best fire pit accessories back to school",
+      "shopper_persona": "back-to-school",
+      "catalog_subject": "fire pit accessories",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 72,
+      "niche_slug": "fire-pit-accessories-for-runners",
+      "brand_idea": "FireUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best fire pit accessories for runners",
+      "shopper_persona": "for runners",
+      "catalog_subject": "fire pit accessories",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 73,
+      "niche_slug": "garden-tools-ebike-accessories",
+      "brand_idea": "GardenUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "ebike"
+      ],
+      "budget_search_hook": "best garden tools ebike accessories",
+      "shopper_persona": "ebike accessories",
+      "catalog_subject": "garden tools",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 74,
+      "niche_slug": "garden-tools-under-$15-stocking-stuffers",
+      "brand_idea": "GardenUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "under-$15"
+      ],
+      "budget_search_hook": "best garden tools under $15 stocking stuffers",
+      "shopper_persona": "under-$15 stocking stuffers",
+      "catalog_subject": "garden tools",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 75,
+      "niche_slug": "garden-tools-for-tweens",
+      "brand_idea": "GardenUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best garden tools for tweens",
+      "shopper_persona": "for tweens",
+      "catalog_subject": "garden tools",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 76,
+      "niche_slug": "seed-starters-for-campers",
+      "brand_idea": "SeedUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best seed starters for campers",
+      "shopper_persona": "for campers",
+      "catalog_subject": "seed starters",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 77,
+      "niche_slug": "seed-starters-baby-shower",
+      "brand_idea": "SeedUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "baby"
+      ],
+      "budget_search_hook": "best seed starters baby shower",
+      "shopper_persona": "baby shower",
+      "catalog_subject": "seed starters",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 78,
+      "niche_slug": "seed-starters-for-secret-santa",
+      "brand_idea": "SeedUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best seed starters for secret santa",
+      "shopper_persona": "for secret santa",
+      "catalog_subject": "seed starters",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 79,
+      "niche_slug": "dog-toys-for-chicken-keepers",
+      "brand_idea": "DogUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best dog toys for chicken keepers",
+      "shopper_persona": "for chicken keepers",
+      "catalog_subject": "dog toys",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 80,
+      "niche_slug": "dog-toys-sensory-friendly",
+      "brand_idea": "DogUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "sensory-friendly"
+      ],
+      "budget_search_hook": "best dog toys sensory friendly",
+      "shopper_persona": "sensory-friendly",
+      "catalog_subject": "dog toys",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 81,
+      "niche_slug": "dog-toys-for-bakers",
+      "brand_idea": "DogUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best dog toys for bakers",
+      "shopper_persona": "for bakers",
+      "catalog_subject": "dog toys",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 82,
+      "niche_slug": "cat-trees-sci-fi-readers",
+      "brand_idea": "CatUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "sci-fi"
+      ],
+      "budget_search_hook": "best cat trees sci fi readers",
+      "shopper_persona": "sci-fi readers",
+      "catalog_subject": "cat trees",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 83,
+      "niche_slug": "cat-trees-summer",
+      "brand_idea": "CatUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "summer"
+      ],
+      "budget_search_hook": "best cat trees summer",
+      "shopper_persona": "summer",
+      "catalog_subject": "cat trees",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 84,
+      "niche_slug": "cat-trees-gardening-beginners",
+      "brand_idea": "CatUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "gardening"
+      ],
+      "budget_search_hook": "best cat trees gardening beginners",
+      "shopper_persona": "gardening beginners",
+      "catalog_subject": "cat trees",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 85,
+      "niche_slug": "aquarium-kits-for-white-elephant",
+      "brand_idea": "AquariumUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best aquarium kits for white elephant",
+      "shopper_persona": "for white elephant",
+      "catalog_subject": "aquarium kits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 86,
+      "niche_slug": "aquarium-kits-for-podcasters",
+      "brand_idea": "AquariumUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best aquarium kits for podcasters",
+      "shopper_persona": "for podcasters",
+      "catalog_subject": "aquarium kits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 87,
+      "niche_slug": "aquarium-kits-for-college-dorms",
+      "brand_idea": "AquariumUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best aquarium kits for college dorms",
+      "shopper_persona": "for college dorms",
+      "catalog_subject": "aquarium kits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 88,
+      "niche_slug": "pet-grooming-for-grandparents",
+      "brand_idea": "PetUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best pet grooming for grandparents",
+      "shopper_persona": "for grandparents",
+      "catalog_subject": "pet grooming",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 89,
+      "niche_slug": "pet-grooming-gardening-beginners",
+      "brand_idea": "PetUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "gardening"
+      ],
+      "budget_search_hook": "best pet grooming gardening beginners",
+      "shopper_persona": "gardening beginners",
+      "catalog_subject": "pet grooming",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 90,
+      "niche_slug": "pet-grooming-for-new-moms",
+      "brand_idea": "PetUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best pet grooming for new moms",
+      "shopper_persona": "for new moms",
+      "catalog_subject": "pet grooming",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 91,
+      "niche_slug": "travel-carriers-orthopedic-sleep",
+      "brand_idea": "TravelUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "orthopedic"
+      ],
+      "budget_search_hook": "best travel carriers orthopedic sleep",
+      "shopper_persona": "orthopedic sleep",
+      "catalog_subject": "travel carriers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 92,
+      "niche_slug": "travel-carriers-hiking-day-packs",
+      "brand_idea": "TravelUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "hiking"
+      ],
+      "budget_search_hook": "best travel carriers hiking day packs",
+      "shopper_persona": "hiking day packs",
+      "catalog_subject": "travel carriers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 93,
+      "niche_slug": "travel-carriers-woodworking-starters",
+      "brand_idea": "TravelUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "woodworking"
+      ],
+      "budget_search_hook": "best travel carriers woodworking starters",
+      "shopper_persona": "woodworking starters",
+      "catalog_subject": "travel carriers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 94,
+      "niche_slug": "diaper-bag-essentials-cookbook-collectors",
+      "brand_idea": "DiaperUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "cookbook"
+      ],
+      "budget_search_hook": "best diaper bag essentials cookbook collectors",
+      "shopper_persona": "cookbook collectors",
+      "catalog_subject": "diaper bag essentials",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 95,
+      "niche_slug": "diaper-bag-essentials-beard-care",
+      "brand_idea": "DiaperUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "beard"
+      ],
+      "budget_search_hook": "best diaper bag essentials beard care",
+      "shopper_persona": "beard care",
+      "catalog_subject": "diaper bag essentials",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 96,
+      "niche_slug": "diaper-bag-essentials-for-closet-refresh",
+      "brand_idea": "DiaperUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best diaper bag essentials for closet refresh",
+      "shopper_persona": "for closet refresh",
+      "catalog_subject": "diaper bag essentials",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 97,
+      "niche_slug": "swaddles-dance-recital",
+      "brand_idea": "SwaddlesUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "dance"
+      ],
+      "budget_search_hook": "best swaddles dance recital",
+      "shopper_persona": "dance recital",
+      "catalog_subject": "swaddles",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 98,
+      "niche_slug": "swaddles-standing-desk",
+      "brand_idea": "SwaddlesUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "standing"
+      ],
+      "budget_search_hook": "best swaddles standing desk",
+      "shopper_persona": "standing desk",
+      "catalog_subject": "swaddles",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 99,
+      "niche_slug": "swaddles-potty-training",
+      "brand_idea": "SwaddlesUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "potty"
+      ],
+      "budget_search_hook": "best swaddles potty training",
+      "shopper_persona": "potty training",
+      "catalog_subject": "swaddles",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 100,
+      "niche_slug": "baby-monitors-motorcycle",
+      "brand_idea": "BabyUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "motorcycle"
+      ],
+      "budget_search_hook": "best baby monitors motorcycle",
+      "shopper_persona": "motorcycle",
+      "catalog_subject": "baby monitors",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 101,
+      "niche_slug": "baby-monitors-for-yogis",
+      "brand_idea": "BabyUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best baby monitors for yogis",
+      "shopper_persona": "for yogis",
+      "catalog_subject": "baby monitors",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 102,
+      "niche_slug": "baby-monitors-for-gamers-on-a-budget",
+      "brand_idea": "BabyUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best baby monitors for gamers on a budget",
+      "shopper_persona": "for gamers on a budget",
+      "catalog_subject": "baby monitors",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 103,
+      "niche_slug": "teethers-under-$50-gifts",
+      "brand_idea": "TeethersUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "under-$50"
+      ],
+      "budget_search_hook": "best teethers under $50 gifts",
+      "shopper_persona": "under-$50 gifts",
+      "catalog_subject": "teethers",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 104,
+      "niche_slug": "teethers-vinyl-collectors",
+      "brand_idea": "TeethersUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "vinyl"
+      ],
+      "budget_search_hook": "best teethers vinyl collectors",
+      "shopper_persona": "vinyl collectors",
+      "catalog_subject": "teethers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 105,
+      "niche_slug": "teethers-woodworking-starters",
+      "brand_idea": "TeethersUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "woodworking"
+      ],
+      "budget_search_hook": "best teethers woodworking starters",
+      "shopper_persona": "woodworking starters",
+      "catalog_subject": "teethers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 106,
+      "niche_slug": "strollers-budget-under-$15-stocking-stuffers",
+      "brand_idea": "StrollersUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "under-$15"
+      ],
+      "budget_search_hook": "best strollers budget under $15 stocking stuffers",
+      "shopper_persona": "under-$15 stocking stuffers",
+      "catalog_subject": "strollers budget",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 107,
+      "niche_slug": "strollers-budget-for-dads",
+      "brand_idea": "StrollersUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best strollers budget for dads",
+      "shopper_persona": "for dads",
+      "catalog_subject": "strollers budget",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 108,
+      "niche_slug": "strollers-budget-baby-shower",
+      "brand_idea": "StrollersUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "baby"
+      ],
+      "budget_search_hook": "best strollers budget baby shower",
+      "shopper_persona": "baby shower",
+      "catalog_subject": "strollers budget",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 109,
+      "niche_slug": "serums-for-beginners",
+      "brand_idea": "SerumsUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best serums for beginners",
+      "shopper_persona": "for beginners",
+      "catalog_subject": "serums",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 110,
+      "niche_slug": "serums-winter",
+      "brand_idea": "SerumsUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "winter"
+      ],
+      "budget_search_hook": "best serums winter",
+      "shopper_persona": "winter",
+      "catalog_subject": "serums",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 111,
+      "niche_slug": "serums-for-dads",
+      "brand_idea": "SerumsUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best serums for dads",
+      "shopper_persona": "for dads",
+      "catalog_subject": "serums",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 112,
+      "niche_slug": "sunscreen-standing-desk",
+      "brand_idea": "SunscreenUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "standing"
+      ],
+      "budget_search_hook": "best sunscreen standing desk",
+      "shopper_persona": "standing desk",
+      "catalog_subject": "sunscreen",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 113,
+      "niche_slug": "sunscreen-gardening-beginners",
+      "brand_idea": "SunscreenUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "gardening"
+      ],
+      "budget_search_hook": "best sunscreen gardening beginners",
+      "shopper_persona": "gardening beginners",
+      "catalog_subject": "sunscreen",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 114,
+      "niche_slug": "sunscreen-for-closet-refresh",
+      "brand_idea": "SunscreenUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best sunscreen for closet refresh",
+      "shopper_persona": "for closet refresh",
+      "catalog_subject": "sunscreen",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 115,
+      "niche_slug": "makeup-brushes-keyboard-learners",
+      "brand_idea": "MakeupUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "keyboard"
+      ],
+      "budget_search_hook": "best makeup brushes keyboard learners",
+      "shopper_persona": "keyboard learners",
+      "catalog_subject": "makeup brushes",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 116,
+      "niche_slug": "makeup-brushes-hiking-day-packs",
+      "brand_idea": "MakeupUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "hiking"
+      ],
+      "budget_search_hook": "best makeup brushes hiking day packs",
+      "shopper_persona": "hiking day packs",
+      "catalog_subject": "makeup brushes",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 117,
+      "niche_slug": "makeup-brushes-for-gamers-on-a-budget",
+      "brand_idea": "MakeupUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best makeup brushes for gamers on a budget",
+      "shopper_persona": "for gamers on a budget",
+      "catalog_subject": "makeup brushes",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 118,
+      "niche_slug": "hair-dryers-for-RV-owners",
+      "brand_idea": "HairUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best hair dryers for RV owners",
+      "shopper_persona": "for RV owners",
+      "catalog_subject": "hair dryers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 119,
+      "niche_slug": "hair-dryers-orthopedic-sleep",
+      "brand_idea": "HairUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "orthopedic"
+      ],
+      "budget_search_hook": "best hair dryers orthopedic sleep",
+      "shopper_persona": "orthopedic sleep",
+      "catalog_subject": "hair dryers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 120,
+      "niche_slug": "hair-dryers-hair-tools",
+      "brand_idea": "HairUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "hair"
+      ],
+      "budget_search_hook": "best hair dryers hair tools",
+      "shopper_persona": "hair tools",
+      "catalog_subject": "hair dryers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 121,
+      "niche_slug": "mens-grooming-kits-fishing-weekend",
+      "brand_idea": "MensUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "fishing"
+      ],
+      "budget_search_hook": "best mens grooming kits fishing weekend",
+      "shopper_persona": "fishing weekend",
+      "catalog_subject": "mens grooming kits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 122,
+      "niche_slug": "mens-grooming-kits-for-teens",
+      "brand_idea": "MensUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best mens grooming kits for teens",
+      "shopper_persona": "for teens",
+      "catalog_subject": "mens grooming kits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 123,
+      "niche_slug": "mens-grooming-kits-ergonomic",
+      "brand_idea": "MensUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "ergonomic"
+      ],
+      "budget_search_hook": "best mens grooming kits ergonomic",
+      "shopper_persona": "ergonomic",
+      "catalog_subject": "mens grooming kits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 124,
+      "niche_slug": "protein-snacks-back-to-school",
+      "brand_idea": "ProteinUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "back-to-school"
+      ],
+      "budget_search_hook": "best protein snacks back to school",
+      "shopper_persona": "back-to-school",
+      "catalog_subject": "protein snacks",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 125,
+      "niche_slug": "protein-snacks-for-campers",
+      "brand_idea": "ProteinUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best protein snacks for campers",
+      "shopper_persona": "for campers",
+      "catalog_subject": "protein snacks",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 126,
+      "niche_slug": "protein-snacks-for-gamers-on-a-budget",
+      "brand_idea": "ProteinUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best protein snacks for gamers on a budget",
+      "shopper_persona": "for gamers on a budget",
+      "catalog_subject": "protein snacks",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 127,
+      "niche_slug": "meal-prep-containers-motorcycle",
+      "brand_idea": "MealUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "motorcycle"
+      ],
+      "budget_search_hook": "best meal prep containers motorcycle",
+      "shopper_persona": "motorcycle",
+      "catalog_subject": "meal prep containers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 128,
+      "niche_slug": "meal-prep-containers-for-cat-people",
+      "brand_idea": "MealUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best meal prep containers for cat people",
+      "shopper_persona": "for cat people",
+      "catalog_subject": "meal prep containers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 129,
+      "niche_slug": "meal-prep-containers-beard-care",
+      "brand_idea": "MealUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "beard"
+      ],
+      "budget_search_hook": "best meal prep containers beard care",
+      "shopper_persona": "beard care",
+      "catalog_subject": "meal prep containers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 130,
+      "niche_slug": "water-filters-for-gamers-on-a-budget",
+      "brand_idea": "WaterUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best water filters for gamers on a budget",
+      "shopper_persona": "for gamers on a budget",
+      "catalog_subject": "water filters",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 131,
+      "niche_slug": "water-filters-for-dads",
+      "brand_idea": "WaterUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best water filters for dads",
+      "shopper_persona": "for dads",
+      "catalog_subject": "water filters",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 132,
+      "niche_slug": "water-filters-car-detailing",
+      "brand_idea": "WaterUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "car"
+      ],
+      "budget_search_hook": "best water filters car detailing",
+      "shopper_persona": "car detailing",
+      "catalog_subject": "water filters",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 133,
+      "niche_slug": "first-aid-kits-potty-training",
+      "brand_idea": "FirstUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "potty"
+      ],
+      "budget_search_hook": "best first aid kits potty training",
+      "shopper_persona": "potty training",
+      "catalog_subject": "first aid kits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 134,
+      "niche_slug": "first-aid-kits-embroidery",
+      "brand_idea": "FirstUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "embroidery"
+      ],
+      "budget_search_hook": "best first aid kits embroidery",
+      "shopper_persona": "embroidery",
+      "catalog_subject": "first aid kits",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 135,
+      "niche_slug": "first-aid-kits-under-$25-gifts",
+      "brand_idea": "FirstUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "under-$25"
+      ],
+      "budget_search_hook": "best first aid kits under $25 gifts",
+      "shopper_persona": "under-$25 gifts",
+      "catalog_subject": "first aid kits",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "25-75",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 136,
+      "niche_slug": "desk-organizers-nail-care",
+      "brand_idea": "DeskUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "nail"
+      ],
+      "budget_search_hook": "best desk organizers nail care",
+      "shopper_persona": "nail care",
+      "catalog_subject": "desk organizers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 137,
+      "niche_slug": "desk-organizers-gardening-beginners",
+      "brand_idea": "DeskUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "gardening"
+      ],
+      "budget_search_hook": "best desk organizers gardening beginners",
+      "shopper_persona": "gardening beginners",
+      "catalog_subject": "desk organizers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 138,
+      "niche_slug": "desk-organizers-bird-watching",
+      "brand_idea": "DeskUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "bird"
+      ],
+      "budget_search_hook": "best desk organizers bird watching",
+      "shopper_persona": "bird watching",
+      "catalog_subject": "desk organizers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 139,
+      "niche_slug": "monitors-arms-for-meal-preppers",
+      "brand_idea": "MonitorsUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best monitors arms for meal preppers",
+      "shopper_persona": "for meal preppers",
+      "catalog_subject": "monitors arms",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 140,
+      "niche_slug": "monitors-arms-STEM",
+      "brand_idea": "MonitorsUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "STEM"
+      ],
+      "budget_search_hook": "best monitors arms STEM",
+      "shopper_persona": "STEM",
+      "catalog_subject": "monitors arms",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 141,
+      "niche_slug": "monitors-arms-under-$15-stocking-stuffers",
+      "brand_idea": "MonitorsUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "under-$15"
+      ],
+      "budget_search_hook": "best monitors arms under $15 stocking stuffers",
+      "shopper_persona": "under-$15 stocking stuffers",
+      "catalog_subject": "monitors arms",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 142,
+      "niche_slug": "webcams-for-weddings",
+      "brand_idea": "WebcamsUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best webcams for weddings",
+      "shopper_persona": "for weddings",
+      "catalog_subject": "webcams",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 143,
+      "niche_slug": "webcams-beard-care",
+      "brand_idea": "WebcamsUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "beard"
+      ],
+      "budget_search_hook": "best webcams beard care",
+      "shopper_persona": "beard care",
+      "catalog_subject": "webcams",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 144,
+      "niche_slug": "webcams-3D-printing-hobby",
+      "brand_idea": "WebcamsUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "3D"
+      ],
+      "budget_search_hook": "best webcams 3D printing hobby",
+      "shopper_persona": "3D printing hobby",
+      "catalog_subject": "webcams",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 145,
+      "niche_slug": "label-makers-for-housewarmings",
+      "brand_idea": "LabelUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best label makers for housewarmings",
+      "shopper_persona": "for housewarmings",
+      "catalog_subject": "label makers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 146,
+      "niche_slug": "label-makers-for-closet-refresh",
+      "brand_idea": "LabelUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best label makers for closet refresh",
+      "shopper_persona": "for closet refresh",
+      "catalog_subject": "label makers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 147,
+      "niche_slug": "label-makers-for-college-dorms",
+      "brand_idea": "LabelUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best label makers for college dorms",
+      "shopper_persona": "for college dorms",
+      "catalog_subject": "label makers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 148,
+      "niche_slug": "bullet-journals-rainy-day",
+      "brand_idea": "BulletUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "rainy-day"
+      ],
+      "budget_search_hook": "best bullet journals rainy day",
+      "shopper_persona": "rainy-day",
+      "catalog_subject": "bullet journals",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 149,
+      "niche_slug": "bullet-journals-for-college-dorms",
+      "brand_idea": "BulletUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best bullet journals for college dorms",
+      "shopper_persona": "for college dorms",
+      "catalog_subject": "bullet journals",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 150,
+      "niche_slug": "bullet-journals-for-teens",
+      "brand_idea": "BulletUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best bullet journals for teens",
+      "shopper_persona": "for teens",
+      "catalog_subject": "bullet journals",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 151,
+      "niche_slug": "yarn-art-supplies",
+      "brand_idea": "YarnUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "art"
+      ],
+      "budget_search_hook": "best yarn art supplies",
+      "shopper_persona": "art supplies",
+      "catalog_subject": "yarn",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 152,
+      "niche_slug": "yarn-for-bakers",
+      "brand_idea": "YarnUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best yarn for bakers",
+      "shopper_persona": "for bakers",
+      "catalog_subject": "yarn",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 153,
+      "niche_slug": "yarn-for-college-dorms",
+      "brand_idea": "YarnUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best yarn for college dorms",
+      "shopper_persona": "for college dorms",
+      "catalog_subject": "yarn",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 154,
+      "niche_slug": "paint-sets-for-new-moms",
+      "brand_idea": "PaintUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best paint sets for new moms",
+      "shopper_persona": "for new moms",
+      "catalog_subject": "paint sets",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 155,
+      "niche_slug": "paint-sets-sci-fi-readers",
+      "brand_idea": "PaintUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "sci-fi"
+      ],
+      "budget_search_hook": "best paint sets sci fi readers",
+      "shopper_persona": "sci-fi readers",
+      "catalog_subject": "paint sets",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 156,
+      "niche_slug": "paint-sets-ergonomic",
+      "brand_idea": "PaintUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "ergonomic"
+      ],
+      "budget_search_hook": "best paint sets ergonomic",
+      "shopper_persona": "ergonomic",
+      "catalog_subject": "paint sets",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 157,
+      "niche_slug": "calligraphy-guitar-beginners",
+      "brand_idea": "CalligraphyUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "guitar"
+      ],
+      "budget_search_hook": "best calligraphy guitar beginners",
+      "shopper_persona": "guitar beginners",
+      "catalog_subject": "calligraphy",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 158,
+      "niche_slug": "calligraphy-for-gamers-on-a-budget",
+      "brand_idea": "CalligraphyUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best calligraphy for gamers on a budget",
+      "shopper_persona": "for gamers on a budget",
+      "catalog_subject": "calligraphy",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 159,
+      "niche_slug": "calligraphy-home-studio-budget",
+      "brand_idea": "CalligraphyUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "home"
+      ],
+      "budget_search_hook": "best calligraphy home studio budget",
+      "shopper_persona": "home studio budget",
+      "catalog_subject": "calligraphy",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 160,
+      "niche_slug": "scrapbooking-for-grandparents",
+      "brand_idea": "ScrapbookingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best scrapbooking for grandparents",
+      "shopper_persona": "for grandparents",
+      "catalog_subject": "scrapbooking",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 161,
+      "niche_slug": "scrapbooking-skincare-starter",
+      "brand_idea": "ScrapbookingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "skincare"
+      ],
+      "budget_search_hook": "best scrapbooking skincare starter",
+      "shopper_persona": "skincare starter",
+      "catalog_subject": "scrapbooking",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 162,
+      "niche_slug": "scrapbooking-orthopedic-sleep",
+      "brand_idea": "ScrapbookingUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "orthopedic"
+      ],
+      "budget_search_hook": "best scrapbooking orthopedic sleep",
+      "shopper_persona": "orthopedic sleep",
+      "catalog_subject": "scrapbooking",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 163,
+      "niche_slug": "Cricut-accessories-rainy-day",
+      "brand_idea": "CricutUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "rainy-day"
+      ],
+      "budget_search_hook": "best Cricut accessories rainy day",
+      "shopper_persona": "rainy-day",
+      "catalog_subject": "Cricut accessories",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 164,
+      "niche_slug": "Cricut-accessories-for-tweens",
+      "brand_idea": "CricutUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best Cricut accessories for tweens",
+      "shopper_persona": "for tweens",
+      "catalog_subject": "Cricut accessories",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 165,
+      "niche_slug": "Cricut-accessories-for-garage-organization",
+      "brand_idea": "CricutUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best Cricut accessories for garage organization",
+      "shopper_persona": "for garage organization",
+      "catalog_subject": "Cricut accessories",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 166,
+      "niche_slug": "floor-jacks-sports-team-gifts",
+      "brand_idea": "FloorUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "sports"
+      ],
+      "budget_search_hook": "best floor jacks sports team gifts",
+      "shopper_persona": "sports team gifts",
+      "catalog_subject": "floor jacks",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 167,
+      "niche_slug": "floor-jacks-for-dog-owners",
+      "brand_idea": "FloorUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best floor jacks for dog owners",
+      "shopper_persona": "for dog owners",
+      "catalog_subject": "floor jacks",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 168,
+      "niche_slug": "floor-jacks-standing-desk",
+      "brand_idea": "FloorUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "standing"
+      ],
+      "budget_search_hook": "best floor jacks standing desk",
+      "shopper_persona": "standing desk",
+      "catalog_subject": "floor jacks",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 169,
+      "niche_slug": "dash-cams-for-dads",
+      "brand_idea": "DashUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best dash cams for dads",
+      "shopper_persona": "for dads",
+      "catalog_subject": "dash cams",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 170,
+      "niche_slug": "dash-cams-under-$25-gifts",
+      "brand_idea": "DashUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "under-$25"
+      ],
+      "budget_search_hook": "best dash cams under $25 gifts",
+      "shopper_persona": "under-$25 gifts",
+      "catalog_subject": "dash cams",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "25-75",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 171,
+      "niche_slug": "dash-cams-ebike-accessories",
+      "brand_idea": "DashUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "ebike"
+      ],
+      "budget_search_hook": "best dash cams ebike accessories",
+      "shopper_persona": "ebike accessories",
+      "catalog_subject": "dash cams",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 172,
+      "niche_slug": "seat-organizers-for-dads",
+      "brand_idea": "SeatUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best seat organizers for dads",
+      "shopper_persona": "for dads",
+      "catalog_subject": "seat organizers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 173,
+      "niche_slug": "seat-organizers-knitting",
+      "brand_idea": "SeatUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "knitting"
+      ],
+      "budget_search_hook": "best seat organizers knitting",
+      "shopper_persona": "knitting",
+      "catalog_subject": "seat organizers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 174,
+      "niche_slug": "seat-organizers-for-closet-refresh",
+      "brand_idea": "SeatUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best seat organizers for closet refresh",
+      "shopper_persona": "for closet refresh",
+      "catalog_subject": "seat organizers",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 175,
+      "niche_slug": "jump-starters-eco-friendly",
+      "brand_idea": "JumpUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "eco-friendly"
+      ],
+      "budget_search_hook": "best jump starters eco friendly",
+      "shopper_persona": "eco-friendly",
+      "catalog_subject": "jump starters",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 176,
+      "niche_slug": "jump-starters-for-new-moms",
+      "brand_idea": "JumpUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best jump starters for new moms",
+      "shopper_persona": "for new moms",
+      "catalog_subject": "jump starters",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 177,
+      "niche_slug": "jump-starters-for-gamers-on-a-budget",
+      "brand_idea": "JumpUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best jump starters for gamers on a budget",
+      "shopper_persona": "for gamers on a budget",
+      "catalog_subject": "jump starters",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 178,
+      "niche_slug": "car-vacuums-car-detailing",
+      "brand_idea": "CarUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "car"
+      ],
+      "budget_search_hook": "best car vacuums car detailing",
+      "shopper_persona": "car detailing",
+      "catalog_subject": "car vacuums",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 179,
+      "niche_slug": "car-vacuums-embroidery",
+      "brand_idea": "CarUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "embroidery"
+      ],
+      "budget_search_hook": "best car vacuums embroidery",
+      "shopper_persona": "embroidery",
+      "catalog_subject": "car vacuums",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 180,
+      "niche_slug": "car-vacuums-for-secret-santa",
+      "brand_idea": "CarUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best car vacuums for secret santa",
+      "shopper_persona": "for secret santa",
+      "catalog_subject": "car vacuums",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 181,
+      "niche_slug": "ukuleles-standing-desk",
+      "brand_idea": "UkulelesUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "standing"
+      ],
+      "budget_search_hook": "best ukuleles standing desk",
+      "shopper_persona": "standing desk",
+      "catalog_subject": "ukuleles",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 182,
+      "niche_slug": "ukuleles-woodworking-starters",
+      "brand_idea": "UkulelesUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "woodworking"
+      ],
+      "budget_search_hook": "best ukuleles woodworking starters",
+      "shopper_persona": "woodworking starters",
+      "catalog_subject": "ukuleles",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 183,
+      "niche_slug": "ukuleles-for-secret-santa",
+      "brand_idea": "UkulelesUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best ukuleles for secret santa",
+      "shopper_persona": "for secret santa",
+      "catalog_subject": "ukuleles",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 184,
+      "niche_slug": "digital-pianos-for-runners",
+      "brand_idea": "DigitalUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best digital pianos for runners",
+      "shopper_persona": "for runners",
+      "catalog_subject": "digital pianos",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 185,
+      "niche_slug": "digital-pianos-for-campers",
+      "brand_idea": "DigitalUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best digital pianos for campers",
+      "shopper_persona": "for campers",
+      "catalog_subject": "digital pianos",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 186,
+      "niche_slug": "digital-pianos-woodworking-starters",
+      "brand_idea": "DigitalUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "woodworking"
+      ],
+      "budget_search_hook": "best digital pianos woodworking starters",
+      "shopper_persona": "woodworking starters",
+      "catalog_subject": "digital pianos",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 187,
+      "niche_slug": "microphones-cookbook-collectors",
+      "brand_idea": "MicrophonesUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "cookbook"
+      ],
+      "budget_search_hook": "best microphones cookbook collectors",
+      "shopper_persona": "cookbook collectors",
+      "catalog_subject": "microphones",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 188,
+      "niche_slug": "microphones-for-garage-organization",
+      "brand_idea": "MicrophonesUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best microphones for garage organization",
+      "shopper_persona": "for garage organization",
+      "catalog_subject": "microphones",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 189,
+      "niche_slug": "microphones-back-to-school",
+      "brand_idea": "MicrophonesUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "back-to-school"
+      ],
+      "budget_search_hook": "best microphones back to school",
+      "shopper_persona": "back-to-school",
+      "catalog_subject": "microphones",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 190,
+      "niche_slug": "studio-headphones-gardening-beginners",
+      "brand_idea": "StudioUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "gardening"
+      ],
+      "budget_search_hook": "best studio headphones gardening beginners",
+      "shopper_persona": "gardening beginners",
+      "catalog_subject": "studio headphones",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 191,
+      "niche_slug": "studio-headphones-for-toddlers",
+      "brand_idea": "StudioUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best studio headphones for toddlers",
+      "shopper_persona": "for toddlers",
+      "catalog_subject": "studio headphones",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "parent Facebook groups"
+    },
+    {
+      "id": 192,
+      "niche_slug": "studio-headphones-for-teens",
+      "brand_idea": "StudioUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best studio headphones for teens",
+      "shopper_persona": "for teens",
+      "catalog_subject": "studio headphones",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 193,
+      "niche_slug": "music-stands-for-small-apartments",
+      "brand_idea": "MusicUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best music stands for small apartments",
+      "shopper_persona": "for small apartments",
+      "catalog_subject": "music stands",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 194,
+      "niche_slug": "music-stands-under-$15-stocking-stuffers",
+      "brand_idea": "MusicUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "under-$15"
+      ],
+      "budget_search_hook": "best music stands under $15 stocking stuffers",
+      "shopper_persona": "under-$15 stocking stuffers",
+      "catalog_subject": "music stands",
+      "people_pay_score": 9,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    },
+    {
+      "id": 195,
+      "niche_slug": "music-stands-winter",
+      "brand_idea": "MusicUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "winter"
+      ],
+      "budget_search_hook": "best music stands winter",
+      "shopper_persona": "winter",
+      "catalog_subject": "music stands",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "X build-in-public"
+    },
+    {
+      "id": 196,
+      "niche_slug": "children's-books-car-detailing",
+      "brand_idea": "Children'SUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "car"
+      ],
+      "budget_search_hook": "best children's books car detailing",
+      "shopper_persona": "car detailing",
+      "catalog_subject": "children's books",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "teacher forums"
+    },
+    {
+      "id": 197,
+      "niche_slug": "children's-books-woodworking-starters",
+      "brand_idea": "Children'SUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "woodworking"
+      ],
+      "budget_search_hook": "best children's books woodworking starters",
+      "shopper_persona": "woodworking starters",
+      "catalog_subject": "children's books",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 198,
+      "niche_slug": "children's-books-beard-care",
+      "brand_idea": "Children'SUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "beard"
+      ],
+      "budget_search_hook": "best children's books beard care",
+      "shopper_persona": "beard care",
+      "catalog_subject": "children's books",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 199,
+      "niche_slug": "mystery-novels-for-dads",
+      "brand_idea": "MysteryUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best mystery novels for dads",
+      "shopper_persona": "for dads",
+      "catalog_subject": "mystery novels",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Pinterest boards"
+    },
+    {
+      "id": 200,
+      "niche_slug": "mystery-novels-for-chicken-keepers",
+      "brand_idea": "MysteryUnder",
+      "amazon_category": "Toys & Games",
+      "commission_pct_typical": 3.0,
+      "commission_verify": "https://affiliate-program.amazon.com/",
+      "buyer_intent_tags": [
+        "gift",
+        "birthday",
+        "holiday",
+        "for"
+      ],
+      "budget_search_hook": "best mystery novels for chicken keepers",
+      "shopper_persona": "for chicken keepers",
+      "catalog_subject": "mystery novels",
+      "people_pay_score": 7,
+      "aov_usd_estimate": "35-120",
+      "distribution_angle": "Reddit niche sub"
+    }
+  ]
+}
