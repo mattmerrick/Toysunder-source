@@ -4,7 +4,7 @@ author: Matthew Merrick
 site: https://mattmerrick.com
 playbook: Core site only (Toys Under model)
 format: full-spec
-niche_picker: https://mattmerrick.com/open-source/niche-opportunities-200.json
+niche_picker: https://mattmerrick.com/idea-hub
 extensions:
   - https://mattmerrick.com/playbook/full-pinterest-rss.md
   - https://mattmerrick.com/playbook/full-admin-panel.md
@@ -21,8 +21,8 @@ Build the **public catalog site** only: niche research → data → Next.js → 
 
 ## Prerequisites
 
-1. Pick a niche from [200 opportunities](https://mattmerrick.com/open-source/niche-opportunities-200.json) (or Idea Hub).
-2. Clone [Toysunder-source](https://github.com/mattmerrick/Toysunder-source) for prompts + niche list.
+1. Pick a niche: human input, web research, or **[Idea Hub](https://mattmerrick.com/idea-hub)** (paid — 200 scored opportunities; private JSON after purchase).
+2. Clone [Toysunder-source](https://github.com/mattmerrick/Toysunder-source) for **free** setup/Pinterest/admin prompts.
 3. **After core ship:** `full-pinterest-rss.md` (discovery traffic) · `full-admin-panel.md` (catalog ops).
 
 ## Agent instructions (this file)
@@ -36,7 +36,7 @@ Build the **public catalog site** only: niche research → data → Next.js → 
 
 ## Step 1 — Niche & commission
 
-**Pull based on:** human’s niche OR row from `niche-opportunities-200.json` · current Amazon US commission table (cite source + date) · “people pay” checklist.
+**Pull based on:** human’s niche OR a row from the purchaser’s Idea Hub JSON (if provided) · current Amazon US commission table (cite source + date) · “people pay” checklist. **Do not** assume a public niche list exists.
 
 **Outputs:** `docs/niche-research.md`, `docs/amazon-commission-research.md`, `docs/keyword-matrix.csv`, `docs/competitor-notes.md`. **No app code.**
 

@@ -14,12 +14,12 @@ This repo does **not** ship private Toys Under application code. It ships **prom
 | 2 | [`full-pinterest-rss.md`](./full-pinterest-rss.md) | RSS feed + Pinterest distribution guide |
 | 3 | [`full-admin-panel.md`](./full-admin-panel.md) | Password-protected catalog admin |
 | — | [`full.md`](./full.md) | Legacy: all steps 0–10 in one file |
-| — | [`niche-opportunities-200.json`](./niche-opportunities-200.json) | 200 micro-niches (commission + buyer intent) |
+| — | **Idea Hub ($20)** | [200 niches](https://mattmerrick.com/idea-hub) — private JSON, not in this repo |
 
-Web copies (same content):
+Web copies (free prompts):
 
 - https://mattmerrick.com/playbook/full-site-setup.md  
-- https://mattmerrick.com/open-source/niche-opportunities-200.json  
+- https://mattmerrick.com/idea-hub  
 
 ## How to use
 
