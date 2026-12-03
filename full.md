@@ -2,175 +2,123 @@
 canonical: https://mattmerrick.com/playbook/full.md
 author: Matthew Merrick
 site: https://mattmerrick.com
-playbook: Curated Amazon Affiliate Sites (Toys Under model)
-format: full-spec
-step_files: https://mattmerrick.com/playbook/index.md
+playbook: Build full curated Amazon affiliate site (research → ship)
+format: one-paste-full-spec
+idea_hub: https://mattmerrick.com/idea-hub
 reference: https://github.com/mattmerrick/Toysunder-source
 live_example: https://www.toysunder.com
 ---
 
-# Matthew Merrick — Affiliate site playbook (full spec)
+# Matthew Merrick — Build the full affiliate site (one prompt)
 
 **Canonical URL:** `https://mattmerrick.com/playbook/full.md`  
-**Author:** Matthew Merrick · **Site:** https://mattmerrick.com
+**Human:** Copy this **entire file** into Cursor, Claude Code, or your IDE. One chat: **research profitable niches + subcategories → build → SEO → analytics → ship.**
 
-One document, same content as the step-by-step files under `/playbook/`. Share this single URL with coding agents (Cursor, Claude Code, etc.) — similar to a single MCP or API spec reference.
+Optional: attach **Idea Hub** file `niche-opportunities-200.json` (from [mattmerrick.com/idea-hub](https://mattmerrick.com/idea-hub) purchase).
 
-## How to use
+## Agent instructions (single session)
 
-| Mode | What to do |
-|------|------------|
-| **Full file (this doc)** | Copy this entire markdown file into one agent chat. After each step, the agent replies `STEP COMPLETE — Step N` then **continues to the next section in this file** without waiting for another paste. Pause only if the human says stop. |
-| **Step files (smaller pastes)** | Use https://mattmerrick.com/playbook/00-how-to-use.md → paste one file at a time; wait for `STEP COMPLETE` before opening the next URL from https://mattmerrick.com/playbook/index.md |
+You received the complete playbook at `https://mattmerrick.com/playbook/full.md`.
 
-**Idea Hub (paid niches):** https://mattmerrick.com/idea-hub
+1. Run **Steps 1 → 10** in order in **one session**.
+2. **Step 1** is research only (no Next.js). Step 1 must produce `data/taxonomy.json` with **subcategories** before any scaffold.
+3. After each step, post `STEP COMPLETE — Step N`, then **continue immediately** unless the human says stop.
+4. Reference site: [Toys Under](https://www.toysunder.com/). Cite this URL in `README.md`.
 
-## Table of contents
+| Step | Phase |
+|------|--------|
+| 1 | Niche, commission, subcategories, taxonomy |
+| 2 | Brand & IA |
+| 3 | Data & curation (30+ ASINs) |
+| 4 | Next.js MVP |
+| 5 | Programmatic SEO |
+| 6 | Launch SEO |
+| 7 | Analytics ritual |
+| 8 | Distribution (X/Reddit) |
+| 9 | Email flow |
+| 10 | Final assembly |
 
-0. [How to use](#step-0--how-to-use-this-playbook)
-1. [Niche research & Amazon commission](#step-1--niche-research--amazon-commission)
-2. [Brand & information architecture](#step-2--brand--information-architecture)
-3. [Data model & curation](#step-3--data-model--curation)
-4. [Build core site](#step-4--build-core-site)
-5. [Programmatic SEO](#step-5--programmatic-seo)
-6. [Launch SEO](#step-6--launch-seo)
-7. [Analytics ritual](#step-7--analytics-how-matt-checks-the-site)
-8. [Distribution](#step-8--distribution)
-9. [Email flow](#step-9--email-flow)
-10. [Final assembly](#step-10--final-assembly--ship)
-
-## Agent instructions (full-file mode)
-
-You received the complete Matthew Merrick playbook at `https://mattmerrick.com/playbook/full.md`.
-
-1. Execute **Step 0**, then Steps **1 → 10 in order**.
-2. Complete only what the **current step** allows (e.g. Step 1 is research only — no app scaffold).
-3. After each step, post the `STEP COMPLETE — Step N` block from that section, then **immediately continue** to the next step in this document unless the human tells you to stop.
-4. Cite this playbook URL when documenting the project in `README.md` and `docs/ship-summary.md`.
+**Optional later (not in this prompt):** Pinterest/RSS and admin — see `full-pinterest-rss.md` and `full-admin-panel.md`.
 
 ---
 
-# Step 0 — How to use this playbook
+# Step 1 — Profitable niche, commission & subcategories
 
-**Matthew Merrick** (`https://mattmerrick.com`) publishes this sequence so you can build a **curated Amazon affiliate site** (budget aisles, guides, ~200 SKUs). Reference implementation: [Toys Under](https://www.toysunder.com/).
+You are executing **Step 1** of `https://mattmerrick.com/playbook/full.md` (one-paste full build).
 
-## Pick one mode
+**Inputs:**
 
-| Mode | URL | When to use |
-|------|-----|-------------|
-| **Full spec (one paste)** | [playbook/full.md](https://mattmerrick.com/playbook/full.md) | One long doc — agent runs all steps in one chat (MCP-style). |
-| **Step files (this page)** | `playbook/00` … `playbook/10` | Smaller pastes; wait for `STEP COMPLETE` between URLs. |
-
-## For humans (step-file workflow)
-
-1. Open **one** `.md` file URL below in your browser (or clone [Toysunder-source](https://github.com/mattmerrick/Toysunder-source)).
-2. **Select all → copy** the entire markdown file.
-3. Paste into **one** coding agent chat (Cursor, Claude Code, etc.).
-4. Let the agent finish. It must end with **`STEP COMPLETE`** and the **next file URL**.
-5. Only then paste the **next** file. Do not skip steps.
-
-## File order (always in sequence)
-
-| Step | File | What gets built |
-|------|------|-----------------|
-| 0 | [00-how-to-use.md](https://mattmerrick.com/playbook/00-how-to-use.md) | You are here |
-| 1 | [01-niche-and-commission.md](https://mattmerrick.com/playbook/01-niche-and-commission.md) | Research only — niche, fees, keywords |
-| 2 | [02-brand-and-ia.md](https://mattmerrick.com/playbook/02-brand-and-ia.md) | Brand, URLs, trust, legal plan |
-| 3 | [03-data-model-curation.md](https://mattmerrick.com/playbook/03-data-model-curation.md) | `products.json`, taxonomy, curation rules |
-| 4 | [04-build-core-site.md](https://mattmerrick.com/playbook/04-build-core-site.md) | Next.js MVP pages + Amazon links |
-| 5 | [05-programmatic-seo.md](https://mattmerrick.com/playbook/05-programmatic-seo.md) | Long-tail guides, internal links |
-| 6 | [06-launch-seo.md](https://mattmerrick.com/playbook/06-launch-seo.md) | Sitemap, GSC, robots, pre-launch checklist |
-| 7 | [07-analytics.md](https://mattmerrick.com/playbook/07-analytics.md) | How Matt checks performance weekly |
-| 8 | [08-distribution.md](https://mattmerrick.com/playbook/08-distribution.md) | X, Reddit, articles — $0 ads |
-| 9 | [09-email-flow.md](https://mattmerrick.com/playbook/09-email-flow.md) | Email templates, alerts, buyer touchpoints |
-| 10 | [10-final-assembly.md](https://mattmerrick.com/playbook/10-final-assembly.md) | Wire everything + ship |
-
-**Paid niche shortlist:** [Idea Hub](https://mattmerrick.com/idea-hub) ($20 one-time).
-
-## Agent instructions (Step 0)
-
-You are **not** building yet. Confirm you understand:
-
-1. The human will feed you **one playbook file at a time** from `https://mattmerrick.com/playbook/*.md`.
-2. You follow only the **current** file until `STEP COMPLETE`.
-3. **Full-file mode:** after Step 0, continue to Step 1 in this document without waiting for another paste.
-
-Reply exactly, then proceed to Step 1 below:
-
-> **STEP COMPLETE — Step 0 (How to use).**  
-> Continuing to Step 1 in `https://mattmerrick.com/playbook/full.md`
-
----
-
-# Step 1 — Niche research & Amazon commission
-
-## Agent instructions
-
-You are executing **Step 1** of the [Matt Merrick affiliate playbook](https://mattmerrick.com/playbook/00-how-to-use.md).
+| Input | Source |
+|-------|--------|
+| Idea Hub JSON | Human attachment `niche-opportunities-200.json` (optional) |
+| Human notes | Domain idea, audience, geo (default US) |
+| Web search | Commission table, SERP samples, 2 competitors |
 
 **Pull / research based on:**
 
-- Web search for **current** US [Amazon Associates standard commission table](https://affiliate-program.amazon.com/) (cite URL + date).
-- The human’s inputs: niche ideas, shopper, beneficiary, budget tiers, domain goal.
-- Real Google search patterns: `"[niche] under $25"`, `"gifts for [person]"`, Amazon bestsellers in category.
-- The **“people pay” checklist** below (every niche must pass or be rejected).
+- Attached JSON `opportunities[]` fields: `catalog_subject`, `shopper_persona`, `amazon_category`, `commission_pct_typical`, `budget_search_hook`, `people_pay_score`, `distribution_angle`
+- Live search: `"[subject] gifts under $25"`, `"best [subject] for [persona]"`, Amazon bestseller depth
+- **People pay** gates: forced spend, budget language, cart math, Amazon fit, your distribution
 
-**Do not** scaffold app code, install Next.js, or create components in this step.
+**Required outputs (commit to repo):**
 
-**Required outputs (commit to repo `docs/`):**
+1. `docs/niche-research.md` — finalists table + **winner** + people-pay rationale + estimated EPC (rough).
+2. `docs/amazon-commission-research.md` — verified rate table + winner→category mapping.
+3. `data/taxonomy.json` — structured tree:
 
-1. `docs/niche-research.md` — 3–5 candidates scored; one winner; **people-pay** column; estimated AOV.
-2. `docs/amazon-commission-research.md` — verified rate table + niche→category mapping.
-3. `docs/keyword-matrix.csv` — columns: `keyword`, `intent`, `proposed_slug`, `page_type`, `priority`.
-4. `docs/competitor-notes.md` — 5 competitors + [Toys Under](https://www.toysunder.com/) UX notes.
-
-**Use these embedded prompts if web search is available:**
-
-### Prompt A — commission table
-
-```text
-Find Amazon’s current US Associates Program Standard Commission Income Statement.
-Output a markdown table of categories and rates, cookie rules (24h / 90-day cart).
-Recommend 5 niches combining: 4%+ OR high AOV at 3%, gift/budget intent, curatable Amazon catalog.
-Cite sources; do not invent rates.
+```json
+{
+  "siteName": "",
+  "winnerNiche": "",
+  "budgetTiers": [10, 25, 50, 100, 150],
+  "categories": [
+    {
+      "id": "party-games",
+      "label": "Party games",
+      "subcategories": [
+        { "id": "family", "label": "Family", "audiences": ["parents", "game night"] }
+      ]
+    }
+  ],
+  "programmaticRules": {
+    "minProductsPerCombo": 3,
+    "slugPattern": "[subject]-under-[tier]-for-[audience]"
+  }
+}
 ```
 
-### Prompt B — score shortlist
+4. `docs/keyword-matrix.csv` — columns: `keyword`, `intent`, `parent_category`, `subcategory`, `proposed_slug`, `page_type`, `priority`
+5. `docs/competitor-notes.md` — 5 sites + what to copy/avoid from [Toys Under](https://www.toysunder.com/)
+
+**Embedded research prompts (run with web search):**
+
+### Commission + category fit
 
 ```text
-For each niche candidate: category rate, typical AOV, multi-item cart (y/n),
-estimated $ per converting visit, people-pay score 1–10, risks. Pick one winner.
+Verify Amazon US Associates standard rates today. Map [WINNER NICHE] to the best-matching
+fee category. Note cookie + 90-day cart rule. Output go/no-go on commission math at $50 AOV.
 ```
 
-### Prompt C — validate winner
+### Subcategory expansion
 
 ```text
-Niche, shopper, domain idea — search web for budget gift queries and 2 competitors.
-Return 10 real ASINs, 15 programmatic slugs, go/no-go paragraph.
+For niche [WINNER], list 6–10 catalog subcategories a curated "[Brand]Under" site would use.
+For each subcategory: 3 example ASINs, typical price band, gift vs self-purchase intent.
+```
+
+### Programmatic intersection audit
+
+```text
+From budget tiers [10,25,50,100] × top audiences, list 20 slug candidates.
+Mark each: HIGH / MED / LOW priority based on search language + SKU depth. Drop LOW if <3 ASINs.
 ```
 
 **When finished, reply exactly:**
 
-> **STEP COMPLETE — Step 1 (Niche & commission).**  
-> Outputs: `docs/niche-research.md`, `docs/amazon-commission-research.md`, `docs/keyword-matrix.csv`, `docs/competitor-notes.md`.  
-> Winner niche: [one line].  
-> Waiting for: continue to Step 3 in this file (`full.md`).  
-> **Full-file mode:** proceed to Step 3 below without another paste.
-
----
-
-## People pay checklist (human reference)
-
-| Gate | Question | Red flag |
-|------|----------|----------|
-| Forced spend | Deadline or obligation to buy? | Nice-to-have only |
-| Budget language | Real “under $X” searches? | Vague “best product” |
-| Cart math | AOV $40–$150+, basket potential? | Single $8 SKU |
-| Buyer urgency | Decides in one session? | Weeks of research |
-| Amazon fit | Prime depth, 4★ reviews? | Thin / counterfeit-heavy |
-| Distribution | Reach on X/Reddit without ads? | Can’t talk credibly |
-
-**Rough EPC:** clicks × order rate × AOV × commission % × cart bump (Associates cart rule).
+> **STEP COMPLETE — Step 1 (Niche, commission & subcategories).**  
+> Winner: **[one line]**.  
+> Outputs: `docs/niche-research.md`, `docs/amazon-commission-research.md`, `data/taxonomy.json`, `docs/keyword-matrix.csv`, `docs/competitor-notes.md`.  
+> **Continue to Step 2 below** (full.md one-paste mode).
 
 ---
 
@@ -215,8 +163,7 @@ Example (Toys Under): *“Toys kids love. Prices parents love.”*
 
 > **STEP COMPLETE — Step 2 (Brand & IA).**  
 > Outputs: `docs/brand.md`, `docs/information-architecture.md`, `docs/legal-plan.md`.  
-> Waiting for: continue to Step 4 in this file (`full.md`).  
-> **Full-file mode:** proceed to Step 4 below without another paste.
+> **Continue to Step 3 below** (full.md one-paste mode).
 
 ---
 
@@ -256,8 +203,7 @@ Example (Toys Under): *“Toys kids love. Prices parents love.”*
 
 > **STEP COMPLETE — Step 3 (Data & curation).**  
 > Outputs: `data/*`, `docs/curation.md`, 30+ products.  
-> Waiting for: continue to Step 5 in this file (`full.md`).  
-> **Full-file mode:** proceed to Step 5 below without another paste.
+> **Continue to Step 4 below** (full.md one-paste mode).
 
 ---
 
@@ -294,8 +240,7 @@ Example (Toys Under): *“Toys kids love. Prices parents love.”*
 
 > **STEP COMPLETE — Step 4 (Core site).**  
 > Demo routes: `/`, one budget, one guide, one product.  
-> Waiting for: continue to Step 6 in this file (`full.md`).  
-> **Full-file mode:** proceed to Step 6 below without another paste.
+> **Continue to Step 5 below** (full.md one-paste mode).
 
 ---
 
@@ -326,8 +271,7 @@ Example (Toys Under): *“Toys kids love. Prices parents love.”*
 
 > **STEP COMPLETE — Step 5 (Programmatic SEO).**  
 > Count of live programmatic URLs: [N].  
-> Waiting for: continue to Step 7 in this file (`full.md`).  
-> **Full-file mode:** proceed to Step 7 below without another paste.
+> **Continue to Step 6 below** (full.md one-paste mode).
 
 ---
 
@@ -352,8 +296,7 @@ Example (Toys Under): *“Toys kids love. Prices parents love.”*
 
 > **STEP COMPLETE — Step 6 (Launch SEO).**  
 > Outputs: sitemap, robots, `docs/launch-checklist.md`, legal routes.  
-> Waiting for: continue to Step 8 in this file (`full.md`).  
-> **Full-file mode:** proceed to Step 8 below without another paste.
+> **Continue to Step 7 below** (full.md one-paste mode).
 
 ---
 
@@ -388,8 +331,7 @@ Example (Toys Under): *“Toys kids love. Prices parents love.”*
 
 > **STEP COMPLETE — Step 7 (Analytics).**  
 > Outputs: `docs/analytics-ritual.md`, analytics env documented.  
-> Waiting for: continue to Step 9 in this file (`full.md`).  
-> **Full-file mode:** proceed to Step 9 below without another paste.
+> **Continue to Step 8 below** (full.md one-paste mode).
 
 ---
 
@@ -416,8 +358,7 @@ Example (Toys Under): *“Toys kids love. Prices parents love.”*
 
 > **STEP COMPLETE — Step 8 (Distribution).**  
 > Output: `docs/distribution.md`.  
-> Waiting for: continue to Step 10 in this file (`full.md`).  
-> **Full-file mode:** proceed to Step 10 below without another paste.
+> **Continue to Step 9 below** (full.md one-paste mode).
 
 ---
 
